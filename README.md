@@ -12,6 +12,8 @@
 
 - 🌐 Web tarafında HTML, CSS ve JavaScript ile arayüzler geliştiriyorum (hava durumu uygulaması, telefon rehberi, çeşitli web siteleri)
 - 🔧 PHP ile sunucu tarafı projeler yapıyorum
+- 🧩 C, Java, Python ve C# ile nesneye yönelik programlama (OOP) yapıyorum
+- 🎨 Bootstrap ve jQuery ile responsive arayüzler kurup Netlify'da yayınlıyorum
 - 🎮 C# ile konsol uygulamaları ve oyun projeleri geliştiriyorum
 - 📚 Sürekli yeni şeyler öğrenip GitHub'da paylaşıyorum
 
@@ -24,6 +26,15 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OOP](https://img.shields.io/badge/OOP-FF6F00?style=for-the-badge)
+
+**⚙️ Framework & Kütüphaneler**
+
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
 **🔧 Araçlar & Platformlar**
 
@@ -31,6 +42,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
 ## 📊 GitHub İstatistikleri
 
